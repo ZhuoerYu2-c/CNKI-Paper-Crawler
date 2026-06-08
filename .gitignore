@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+.env
+*.local
+*.log
+cnki_profile/
+tmp_profiles/
+Paper_test/*
+!Paper_test/.gitkeep
+raw/
+token.txt
